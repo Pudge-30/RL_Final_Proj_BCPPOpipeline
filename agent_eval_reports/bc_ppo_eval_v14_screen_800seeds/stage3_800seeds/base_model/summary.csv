@@ -1,0 +1,5 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_v12a_v6a125_kl_bc_sparse002_1250000,base_model,0.55,0.59125,440,473,800,0,0,3.845,4.18375
+bc_v13_conservative_r01,base_model,0.56375,0.58125,451,465,800,0,0,3.7925,4.03875
+bc_v13_explore_r05,base_model,0.57625,0.58875,461,471,800,0,0,3.72,4.3375
+bc_v6a_from_v3_12500000,base_model,0.5525,0.595,442,476,800,0,0,3.91,3.9475

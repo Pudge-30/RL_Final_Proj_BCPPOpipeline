@@ -1,0 +1,67 @@
+[
+  {
+    "candidate": "bc_v12a_v6a125_kl_bc_sparse002_1250000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.5575,
+    "candidate_as_agent1_win_rate": 0.59,
+    "candidate_as_agent0_wins": 223,
+    "candidate_as_agent1_wins": 236,
+    "matches_per_side": 400,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.6475,
+    "avg_city_tiles_as_agent1": 4.2075
+  },
+  {
+    "candidate": "bc_v13_conservative_r01",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.5575,
+    "candidate_as_agent1_win_rate": 0.56,
+    "candidate_as_agent0_wins": 223,
+    "candidate_as_agent1_wins": 224,
+    "matches_per_side": 400,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.785,
+    "avg_city_tiles_as_agent1": 3.84
+  },
+  {
+    "candidate": "bc_v13_explore_r05",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.525,
+    "candidate_as_agent1_win_rate": 0.575,
+    "candidate_as_agent0_wins": 210,
+    "candidate_as_agent1_wins": 230,
+    "matches_per_side": 400,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.9,
+    "avg_city_tiles_as_agent1": 4.1825
+  },
+  {
+    "candidate": "bc_v13_balanced_r02",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.5175,
+    "candidate_as_agent1_win_rate": 0.63,
+    "candidate_as_agent0_wins": 207,
+    "candidate_as_agent1_wins": 252,
+    "matches_per_side": 400,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.5675,
+    "avg_city_tiles_as_agent1": 4.0975
+  },
+  {
+    "candidate": "bc_v6a_from_v3_12500000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.52,
+    "candidate_as_agent1_win_rate": 0.5625,
+    "candidate_as_agent0_wins": 208,
+    "candidate_as_agent1_wins": 225,
+    "matches_per_side": 400,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.6175,
+    "avg_city_tiles_as_agent1": 4.105
+  }
+]

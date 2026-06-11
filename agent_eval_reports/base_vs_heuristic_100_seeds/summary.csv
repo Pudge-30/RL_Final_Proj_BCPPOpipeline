@@ -1,0 +1,4 @@
+side,matches,base_model_wins,heuristic_model_wins,ties,base_model_win_rate,heuristic_model_win_rate,avg_steps,base_model_avg_city_tiles,heuristic_model_avg_city_tiles,base_model_avg_units,heuristic_model_avg_units
+base_model_vs_heuristic_model,100,40,60,0,0.4,0.6,277.63,3.13,4.51,3.43,5.15
+heuristic_model_vs_base_model,100,34,66,0,0.34,0.66,276.72,3.31,5.65,3.47,5.88
+overall,200,74,126,0,0.37,0.63,,,,,

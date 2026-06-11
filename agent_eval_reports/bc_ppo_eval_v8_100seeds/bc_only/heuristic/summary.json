@@ -1,0 +1,28 @@
+[
+  {
+    "candidate": "bc_bail_v8a_top25_bc_only",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.2,
+    "candidate_as_agent1_win_rate": 0.26,
+    "candidate_as_agent0_wins": 20,
+    "candidate_as_agent1_wins": 26,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 2.34,
+    "avg_city_tiles_as_agent1": 2.66
+  },
+  {
+    "candidate": "bc_bail_v8b_top35_bc_only",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.23,
+    "candidate_as_agent1_win_rate": 0.22,
+    "candidate_as_agent0_wins": 23,
+    "candidate_as_agent1_wins": 22,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 2.47,
+    "avg_city_tiles_as_agent1": 2.47
+  }
+]

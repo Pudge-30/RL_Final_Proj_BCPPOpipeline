@@ -1,0 +1,17 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_v12a_v6a125_kl_bc_sparse002_0250000,base_model,0.49,0.5,49,50,100,0,0,4.23,4.09
+bc_v12a_v6a125_kl_bc_sparse002_0500000,base_model,0.59,0.58,59,58,100,0,0,4.22,4.09
+bc_v12a_v6a125_kl_bc_sparse002_0750000,base_model,0.52,0.51,52,51,100,0,0,4.01,3.96
+bc_v12a_v6a125_kl_bc_sparse002_1000000,base_model,0.52,0.58,52,58,100,0,0,3.74,3.6
+bc_v12a_v6a125_kl_bc_sparse002_1250000,base_model,0.55,0.7,55,70,100,0,0,3.85,4.31
+bc_v12a_v6a125_kl_bc_sparse002_1500000,base_model,0.51,0.55,51,55,100,0,0,4.23,3.41
+bc_v12a_v6a125_kl_bc_sparse002_1750000,base_model,0.51,0.64,51,64,100,0,0,3.82,4.33
+bc_v12a_v6a125_kl_bc_sparse002_2000000,base_model,0.52,0.56,52,56,100,0,0,3.69,3.91
+bc_v12b_v9c_bc_kl_bc_puresparse_0250000,base_model,0.53,0.52,53,52,100,0,0,4.03,3.14
+bc_v12b_v9c_bc_kl_bc_puresparse_0500000,base_model,0.51,0.46,51,46,100,0,0,3.94,3.67
+bc_v12b_v9c_bc_kl_bc_puresparse_0750000,base_model,0.53,0.52,53,52,100,0,0,3.96,3.61
+bc_v12b_v9c_bc_kl_bc_puresparse_1000000,base_model,0.58,0.5,58,50,100,0,0,4.04,3.87
+bc_v12b_v9c_bc_kl_bc_puresparse_1250000,base_model,0.53,0.62,53,62,100,0,0,4.06,4.21
+bc_v12b_v9c_bc_kl_bc_puresparse_1500000,base_model,0.54,0.46,54,46,100,0,0,3.78,3.64
+bc_v12b_v9c_bc_kl_bc_puresparse_1750000,base_model,0.57,0.53,57,53,100,0,0,4.49,3.23
+bc_v12b_v9c_bc_kl_bc_puresparse_2000000,base_model,0.52,0.5,52,50,100,0,0,3.78,3.43

@@ -1,0 +1,57 @@
+[
+  {
+    "rank": 1,
+    "candidate": "long_horizon_vs_base_gamma9993_slow",
+    "model_path": "models_optimization/long_horizon_vs_base_gamma9993_slow.zip",
+    "reason": "optimization 组对 base_model 胜率前列",
+    "metrics": {
+      "vs_base_model": 0.53,
+      "wins": 106,
+      "matches": 200
+    }
+  },
+  {
+    "rank": 2,
+    "candidate": "long_horizon_vs_base_gamma9985_fast",
+    "model_path": "models_optimization/long_horizon_vs_base_gamma9985_fast.zip",
+    "reason": "optimization 组对 base_model 胜率前列",
+    "metrics": {
+      "vs_base_model": 0.475,
+      "wins": 95,
+      "matches": 200
+    }
+  },
+  {
+    "rank": 3,
+    "candidate": "long_horizon_vs_heuristic_nsteps16384",
+    "model_path": "models_optimization/long_horizon_vs_heuristic_nsteps16384.zip",
+    "reason": "optimization 组对 heuristic 胜率前列",
+    "metrics": {
+      "vs_heuristic": 0.28,
+      "wins": 56,
+      "matches": 200
+    }
+  },
+  {
+    "rank": 4,
+    "candidate": "long_horizon_vs_heuristic_clip008_lowent",
+    "model_path": "models_optimization/long_horizon_vs_heuristic_clip008_lowent.zip",
+    "reason": "optimization 组对 heuristic 胜率前列",
+    "metrics": {
+      "vs_heuristic": 0.265,
+      "wins": 53,
+      "matches": 200
+    }
+  },
+  {
+    "rank": 5,
+    "candidate": "long_horizon_vs_heuristic",
+    "model_path": "models/long_horizon_vs_heuristic.zip",
+    "reason": "hparam matrix 组双对手平均胜率前列",
+    "metrics": {
+      "vs_base_model": 0.615,
+      "vs_heuristic": 0.39,
+      "dual_average": 0.5025
+    }
+  }
+]

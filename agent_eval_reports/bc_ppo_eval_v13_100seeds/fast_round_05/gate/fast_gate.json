@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "candidate": "bc_v13_explore_r05",
+      "baseline": "base_model",
+      "wins": 26,
+      "matches": 40,
+      "win_rate": 0.65,
+      "agent0_win_rate": 0.65,
+      "agent1_win_rate": 0.65,
+      "min_side_win_rate": 0.65,
+      "wilson_low_95": 0.4950559699353738,
+      "avg_city_tiles": 4.825
+    },
+    {
+      "candidate": "bc_v13_v9diverse_r05",
+      "baseline": "base_model",
+      "wins": 22,
+      "matches": 40,
+      "win_rate": 0.55,
+      "agent0_win_rate": 0.55,
+      "agent1_win_rate": 0.55,
+      "min_side_win_rate": 0.55,
+      "wilson_low_95": 0.3982882988844078,
+      "avg_city_tiles": 4.925000000000001
+    },
+    {
+      "candidate": "bc_v13_conservative_r05",
+      "baseline": "base_model",
+      "wins": 21,
+      "matches": 40,
+      "win_rate": 0.525,
+      "agent0_win_rate": 0.65,
+      "agent1_win_rate": 0.4,
+      "min_side_win_rate": 0.4,
+      "wilson_low_95": 0.37497106853929735,
+      "avg_city_tiles": 4.6
+    },
+    {
+      "candidate": "bc_v13_balanced_r05",
+      "baseline": "base_model",
+      "wins": 19,
+      "matches": 40,
+      "win_rate": 0.475,
+      "agent0_win_rate": 0.4,
+      "agent1_win_rate": 0.55,
+      "min_side_win_rate": 0.4,
+      "wilson_low_95": 0.32935229550181694,
+      "avg_city_tiles": 3.65
+    }
+  ],
+  "passed": [
+    {
+      "candidate": "bc_v13_explore_r05",
+      "baseline": "base_model",
+      "wins": 26,
+      "matches": 40,
+      "win_rate": 0.65,
+      "agent0_win_rate": 0.65,
+      "agent1_win_rate": 0.65,
+      "min_side_win_rate": 0.65,
+      "wilson_low_95": 0.4950559699353738,
+      "avg_city_tiles": 4.825
+    }
+  ]
+}

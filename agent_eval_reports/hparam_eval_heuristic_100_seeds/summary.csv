@@ -1,0 +1,10 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+stable_vs_empty,heuristic,0.15,0.19,15,19,100,0,0,2.17,1.91
+stable_vs_base,heuristic,0.22,0.26,22,26,100,0,0,2.08,2.71
+stable_vs_heuristic,heuristic,0.25,0.3,25,30,100,0,0,2.87,3.21
+explore_vs_empty,heuristic,0.16,0.12,16,12,100,0,0,1.72,1.78
+explore_vs_base,heuristic,0.23,0.25,23,25,100,0,0,2.88,2.38
+explore_vs_heuristic,heuristic,0.17,0.14,17,14,100,0,0,1.93,1.89
+long_horizon_vs_empty,heuristic,0.21,0.25,21,25,100,0,0,2.42,3.39
+long_horizon_vs_base,heuristic,0.3,0.39,30,39,100,0,0,3.13,4.48
+long_horizon_vs_heuristic,heuristic,0.38,0.4,38,40,100,0,0,3.89,4.59

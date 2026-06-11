@@ -1,0 +1,2 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_heuristic_model_oriented_v3_bc_only,heuristic,0.09,0.12,9,12,100,0,0,0.63,1.09

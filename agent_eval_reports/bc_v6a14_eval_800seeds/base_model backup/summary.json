@@ -1,0 +1,15 @@
+[
+  {
+    "candidate": "bc_v6a_from_v3_14000000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.51125,
+    "candidate_as_agent1_win_rate": 0.5475,
+    "candidate_as_agent0_wins": 409,
+    "candidate_as_agent1_wins": 438,
+    "matches_per_side": 800,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.525,
+    "avg_city_tiles_as_agent1": 3.93625
+  }
+]

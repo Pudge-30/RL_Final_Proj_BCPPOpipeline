@@ -1,0 +1,93 @@
+[
+  {
+    "candidate": "bc_heuristic_model_oriented_v3_12000000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.54,
+    "candidate_as_agent1_win_rate": 0.535,
+    "candidate_as_agent0_wins": 108,
+    "candidate_as_agent1_wins": 107,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.225,
+    "avg_city_tiles_as_agent1": 3.295
+  },
+  {
+    "candidate": "bc_v12a_v6a125_kl_bc_sparse002_1250000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.56,
+    "candidate_as_agent1_win_rate": 0.6,
+    "candidate_as_agent0_wins": 112,
+    "candidate_as_agent1_wins": 120,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.415,
+    "avg_city_tiles_as_agent1": 3.885
+  },
+  {
+    "candidate": "bc_v13_balanced_r02",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.52,
+    "candidate_as_agent1_win_rate": 0.6,
+    "candidate_as_agent0_wins": 104,
+    "candidate_as_agent1_wins": 120,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.295,
+    "avg_city_tiles_as_agent1": 3.57
+  },
+  {
+    "candidate": "bc_v13_conservative_r01",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.55,
+    "candidate_as_agent1_win_rate": 0.605,
+    "candidate_as_agent0_wins": 110,
+    "candidate_as_agent1_wins": 121,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.38,
+    "avg_city_tiles_as_agent1": 4.045
+  },
+  {
+    "candidate": "bc_v13_explore_r05",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.55,
+    "candidate_as_agent1_win_rate": 0.6,
+    "candidate_as_agent0_wins": 110,
+    "candidate_as_agent1_wins": 120,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.4,
+    "avg_city_tiles_as_agent1": 3.545
+  },
+  {
+    "candidate": "bc_v4_balanced_expert_14000000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.51,
+    "candidate_as_agent1_win_rate": 0.555,
+    "candidate_as_agent0_wins": 102,
+    "candidate_as_agent1_wins": 111,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.635,
+    "avg_city_tiles_as_agent1": 3.705
+  },
+  {
+    "candidate": "bc_v6a_from_v3_12500000",
+    "baseline": "base_model",
+    "candidate_as_agent0_win_rate": 0.525,
+    "candidate_as_agent1_win_rate": 0.56,
+    "candidate_as_agent0_wins": 105,
+    "candidate_as_agent1_wins": 112,
+    "matches_per_side": 200,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.825,
+    "avg_city_tiles_as_agent1": 3.65
+  }
+]

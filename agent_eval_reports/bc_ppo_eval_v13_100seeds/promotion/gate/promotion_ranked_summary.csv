@@ -1,0 +1,7 @@
+candidate,baseline,wins,matches,win_rate,agent0_win_rate,agent1_win_rate,min_side_win_rate,wilson_low_95,avg_city_tiles
+bc_v13_conservative_r01,base_model,125,200,0.625,0.58,0.67,0.58,0.5561417515728713,4.02
+bc_v13_balanced_r02,base_model,122,200,0.61,0.54,0.68,0.54,0.5409361758928833,3.8200000000000003
+bc_v13_explore_r05,base_model,121,200,0.605,0.59,0.62,0.59,0.5358822087449842,3.8499999999999996
+bc_v13_v9diverse_r01,base_model,106,200,0.53,0.46,0.6,0.46,0.46091557335361155,4.325
+bc_v13_explore_r06,base_model,104,200,0.52,0.47,0.57,0.47,0.45103660055816547,3.415
+bc_v13_balanced_r01,base_model,100,200,0.5,0.45,0.55,0.45,0.4313596220903452,3.69

@@ -1,0 +1,10 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_weighted_seed1000_finetune_v1_4000000,base_model,0.48,0.5,48,50,100,0,0,2.32,2.7
+bc_weighted_seed1000_finetune_v1_6000000,base_model,0.46,0.52,46,52,100,0,0,2.25,2.98
+bc_weighted_seed1000_finetune_v1_8000000,base_model,0.47,0.52,47,52,100,0,0,2.91,2.9
+bc_weighted_seed1000_finetune_v1_10000000,base_model,0.49,0.56,49,56,100,0,0,2.66,3.24
+bc_weighted_seed1000_finetune_v1_12000000,base_model,0.49,0.58,49,58,100,0,0,2.8,2.97
+bc_weighted_seed1000_finetune_v1_14000000,base_model,0.53,0.4,53,40,100,0,0,2.89,2.39
+bc_weighted_seed1000_finetune_v1_16000000,base_model,0.47,0.49,47,49,100,0,0,2.58,2.85
+bc_weighted_seed1000_finetune_v1_18000000,base_model,0.49,0.58,49,58,100,0,0,2.23,2.99
+bc_weighted_seed1000_finetune_v1_20000000,base_model,0.5,0.43,50,43,100,0,0,2.44,2.55

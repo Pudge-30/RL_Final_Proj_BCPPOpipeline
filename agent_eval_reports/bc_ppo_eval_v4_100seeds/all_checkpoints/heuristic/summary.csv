@@ -1,0 +1,13 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_v4_balanced_expert_2000000,heuristic,0.24,0.31,24,31,100,0,0,2.65,2.56
+bc_v4_balanced_expert_4000000,heuristic,0.2,0.28,20,28,100,0,0,1.89,3.04
+bc_v4_balanced_expert_6000000,heuristic,0.38,0.35,38,35,100,0,0,4.13,3.94
+bc_v4_balanced_expert_8000000,heuristic,0.32,0.3,32,30,100,0,0,3.63,3.03
+bc_v4_balanced_expert_10000000,heuristic,0.33,0.37,33,37,100,0,0,3.49,4.34
+bc_v4_balanced_expert_11000000,heuristic,0.36,0.34,36,34,100,0,0,3.66,3.53
+bc_v4_balanced_expert_12000000,heuristic,0.35,0.33,35,33,100,0,0,3.58,4.03
+bc_v4_balanced_expert_13000000,heuristic,0.38,0.36,38,36,100,0,0,3.75,4.35
+bc_v4_balanced_expert_14000000,heuristic,0.36,0.36,36,36,100,0,0,4.29,4.32
+bc_v4_balanced_expert_16000000,heuristic,0.35,0.34,35,34,100,0,0,4.15,3.76
+bc_v4_balanced_expert_18000000,heuristic,0.38,0.34,38,34,100,0,0,4.58,3.85
+bc_v4_balanced_expert_20000000,heuristic,0.29,0.39,29,39,100,0,0,3.69,3.81

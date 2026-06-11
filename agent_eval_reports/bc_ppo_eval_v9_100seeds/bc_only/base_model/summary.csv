@@ -1,0 +1,4 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_bail_v9a_base_top10_bc_only,base_model,0.48,0.42,48,42,100,0,0,2.89,2.78
+bc_bail_v9b_base_top15_bc_only,base_model,0.22,0.3,22,30,100,0,0,1.52,1.2
+bc_bail_v9c_base_top20_bc_only,base_model,0.49,0.51,49,51,100,0,0,4.05,3.63

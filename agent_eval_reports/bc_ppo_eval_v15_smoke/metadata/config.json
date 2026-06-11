@@ -1,0 +1,46 @@
+{
+  "starts": [
+    {
+      "key": "v13explore",
+      "path": "models_imitation/finetuned_v13/bc_v13_explore_r05.zip",
+      "note": "V14 800 seeds \u6700\u5f3a\uff0cvs base_model 58.25%"
+    }
+  ],
+  "variants": [
+    {
+      "key": "micro_sparse002",
+      "reward_mode": "sparse_mix_002",
+      "lr": 5e-07,
+      "clip_range": 0.03,
+      "ent_coef": 0.0003,
+      "kl_coef": 0.02,
+      "bc_coef": 0.015,
+      "hard_seed_prob": 0.5,
+      "note": "\u6700\u4fdd\u5b88\uff0c\u5c0f\u6b65\u4fdd\u7559\u539f\u7b56\u7565"
+    }
+  ],
+  "step_grid": [
+    25000
+  ],
+  "candidates": [
+    {
+      "name": "bc_v15_v13explore_micro_sparse002_025000",
+      "start": "v13explore",
+      "variant": "micro_sparse002",
+      "steps": 25000,
+      "model_path": "/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models_imitation/finetuned_v15_smoke/bc_v15_v13explore_micro_sparse002_025000.zip"
+    }
+  ],
+  "opponent_pool": "model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models/base_model.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models_imitation/finetuned_v13/bc_v13_explore_r05.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models_imitation/finetuned_v6/bc_v6a_from_v3_12500000.zip,model:/home/kinova/qyh/tmp/Reinforcement_Learning/finalproj/proj2/models_imitation/finetuned_v12/eval_checkpoints/bc_v12a_v6a125_kl_bc_sparse002_1250000.zip",
+  "stage_seeds": {
+    "stage1_200seeds": [
+      0
+    ],
+    "stage2_400seeds": [
+      0
+    ],
+    "stage3_800seeds": [
+      0
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_v4_balanced_expert_bc_only,base_model,0.24,0.35,24,35,100,0,0,1.46,2.23

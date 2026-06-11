@@ -1,0 +1,7 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_v7_from_v6a14_14250000,base_model,0.56,0.58,56,58,100,0,0,3.47,4.03
+bc_v7_from_v6a14_14500000,base_model,0.48,0.54,48,54,100,0,0,3.6,3.74
+bc_v7_from_v6a14_14750000,base_model,0.54,0.6,54,60,100,0,0,3.63,3.46
+bc_v7_from_v6a14_15000000,base_model,0.57,0.54,57,54,100,0,0,3.83,3.85
+bc_v7_from_v6a14_15500000,base_model,0.57,0.57,57,57,100,0,0,3.71,3.92
+bc_v7_from_v6a14_16000000,base_model,0.54,0.59,54,59,100,0,0,3.22,3.72

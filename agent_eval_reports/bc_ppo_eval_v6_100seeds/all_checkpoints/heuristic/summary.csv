@@ -1,0 +1,13 @@
+candidate,baseline,candidate_as_agent0_win_rate,candidate_as_agent1_win_rate,candidate_as_agent0_wins,candidate_as_agent1_wins,matches_per_side,ties_as_agent0,ties_as_agent1,avg_city_tiles_as_agent0,avg_city_tiles_as_agent1
+bc_v6a_from_v3_12500000,heuristic,0.44,0.44,44,44,100,0,0,4.9,4.29
+bc_v6a_from_v3_13000000,heuristic,0.38,0.42,38,42,100,0,0,4.57,4.54
+bc_v6a_from_v3_13500000,heuristic,0.45,0.34,45,34,100,0,0,5.13,4.24
+bc_v6a_from_v3_14000000,heuristic,0.41,0.35,41,35,100,0,0,4.47,4.29
+bc_v6a_from_v3_15000000,heuristic,0.35,0.36,35,36,100,0,0,4.18,4.38
+bc_v6a_from_v3_16000000,heuristic,0.36,0.34,36,34,100,0,0,4.11,4.05
+bc_v6b_from_v4_14500000,heuristic,0.42,0.42,42,42,100,0,0,4.41,4.47
+bc_v6b_from_v4_15000000,heuristic,0.4,0.42,40,42,100,0,0,4.64,4.4
+bc_v6b_from_v4_15500000,heuristic,0.33,0.34,33,34,100,0,0,3.73,4.5
+bc_v6b_from_v4_16000000,heuristic,0.38,0.41,38,41,100,0,0,4.01,4.67
+bc_v6b_from_v4_17000000,heuristic,0.43,0.39,43,39,100,0,0,4.11,4.1
+bc_v6b_from_v4_18000000,heuristic,0.38,0.35,38,35,100,0,0,4.23,3.7

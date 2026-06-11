@@ -1,0 +1,36 @@
+{
+  "base_model_vs_heuristic_model": {
+    "matches": 100,
+    "base_model_wins": 40,
+    "heuristic_model_wins": 60,
+    "ties": 0,
+    "base_model_win_rate": 0.4,
+    "heuristic_model_win_rate": 0.6,
+    "avg_steps": 277.63,
+    "base_model_avg_city_tiles": 3.13,
+    "heuristic_model_avg_city_tiles": 4.51,
+    "base_model_avg_units": 3.43,
+    "heuristic_model_avg_units": 5.15
+  },
+  "heuristic_model_vs_base_model": {
+    "matches": 100,
+    "base_model_wins": 34,
+    "heuristic_model_wins": 66,
+    "ties": 0,
+    "base_model_win_rate": 0.34,
+    "heuristic_model_win_rate": 0.66,
+    "avg_steps": 276.72,
+    "base_model_avg_city_tiles": 3.31,
+    "heuristic_model_avg_city_tiles": 5.65,
+    "base_model_avg_units": 3.47,
+    "heuristic_model_avg_units": 5.88
+  },
+  "overall": {
+    "matches": 200,
+    "base_model_wins": 74,
+    "heuristic_model_wins": 126,
+    "ties": 0,
+    "base_model_win_rate": 0.37,
+    "heuristic_model_win_rate": 0.63
+  }
+}

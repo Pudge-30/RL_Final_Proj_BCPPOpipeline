@@ -1,0 +1,15 @@
+[
+  {
+    "candidate": "bc_weighted_seed1000_finetune_v1_4000000",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.2,
+    "candidate_as_agent1_win_rate": 0.34,
+    "candidate_as_agent0_wins": 20,
+    "candidate_as_agent1_wins": 34,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 2.7,
+    "avg_city_tiles_as_agent1": 3.33
+  }
+]

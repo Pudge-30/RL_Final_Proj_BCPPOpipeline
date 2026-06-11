@@ -1,0 +1,96 @@
+# =============================================================================
+# Lux AI RL 项目 .gitignore
+# 目标：保留训练代码 + 评估摘要，忽略大体量训练产物与日志
+# =============================================================================
+
+# --- Python / 编辑器 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+.env.*
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- 训练日志（根目录散落 + logs/ 目录）---
+logs/
+*.log
+log.txt
+nohup.out
+
+# --- 模型 checkpoint（训练产物，体积巨大）---
+models_imitation/
+models_optimization/
+# 早期探索 checkpoint，保留 base/heuristic 参考模型即可
+models/explore_*.zip
+models/stable_*.zip
+models/long_horizon_*.zip
+models/*.reward_curve.csv
+models/*.reward_curve.svg
+
+# 通用模型/权重格式
+*.zip
+!models/base_model.zip
+!models/heuristic_model.zip
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# 训练中间工作目录
+.work_*/
+**/rl_model_*/
+
+# --- 数据集（离线采集数据，可重新生成）---
+datasets/
+
+# --- TensorBoard ---
+lux_tensorboard/
+lux_tensorboard_*/
+
+# --- Kaggle 提交包与评估 replay 目录 ---
+kaggle_submissions/
+submission_*/
+
+# --- 评估报告：保留摘要，忽略大体量明细 ---
+agent_eval_reports/back_up/
+agent_eval_reports/**/replays/
+agent_eval_reports/**/*.html
+agent_eval_reports/**/results.json
+
+# --- 大体积文档 / 压缩包 / 可视化 ---
+*.tar.gz
+*.tar
+*.7z
+*.pdf
+*.docx
+*.doc
+lux-ai-2021.zip
+replay.html
+*.ipynb_checkpoints/
+
+# --- 训练曲线（模型目录内已有 config.json 记录超参）---
+**/reward_curve.csv
+**/reward_curve.svg
+**/*.config.json
+
+# --- 其他 ---
+*.tmp
+*.bak
+.cache/

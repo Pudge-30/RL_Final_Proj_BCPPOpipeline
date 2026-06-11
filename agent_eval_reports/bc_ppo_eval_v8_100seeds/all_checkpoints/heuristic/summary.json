@@ -1,0 +1,67 @@
+[
+  {
+    "candidate": "bc_v8a_bail_top25_10000000",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.25,
+    "candidate_as_agent1_win_rate": 0.22,
+    "candidate_as_agent0_wins": 25,
+    "candidate_as_agent1_wins": 22,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 2.58,
+    "avg_city_tiles_as_agent1": 2.83
+  },
+  {
+    "candidate": "bc_v8a_bail_top25_11000000",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.28,
+    "candidate_as_agent1_win_rate": 0.26,
+    "candidate_as_agent0_wins": 28,
+    "candidate_as_agent1_wins": 26,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.02,
+    "avg_city_tiles_as_agent1": 3
+  },
+  {
+    "candidate": "bc_v8a_bail_top25_12000000",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.25,
+    "candidate_as_agent1_win_rate": 0.27,
+    "candidate_as_agent0_wins": 25,
+    "candidate_as_agent1_wins": 27,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 2.92,
+    "avg_city_tiles_as_agent1": 2.66
+  },
+  {
+    "candidate": "bc_v8a_bail_top25_13000000",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.28,
+    "candidate_as_agent1_win_rate": 0.3,
+    "candidate_as_agent0_wins": 28,
+    "candidate_as_agent1_wins": 30,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 3.29,
+    "avg_city_tiles_as_agent1": 3.06
+  },
+  {
+    "candidate": "bc_v8a_bail_top25_14000000",
+    "baseline": "heuristic",
+    "candidate_as_agent0_win_rate": 0.3,
+    "candidate_as_agent1_win_rate": 0.28,
+    "candidate_as_agent0_wins": 30,
+    "candidate_as_agent1_wins": 28,
+    "matches_per_side": 100,
+    "ties_as_agent0": 0,
+    "ties_as_agent1": 0,
+    "avg_city_tiles_as_agent0": 2.8,
+    "avg_city_tiles_as_agent1": 3.25
+  }
+]

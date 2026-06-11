@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "candidate": "bc_v13_v9diverse_r01",
+      "baseline": "base_model",
+      "wins": 27,
+      "matches": 40,
+      "win_rate": 0.675,
+      "agent0_win_rate": 0.7,
+      "agent1_win_rate": 0.65,
+      "min_side_win_rate": 0.65,
+      "wilson_low_95": 0.52017458088898,
+      "avg_city_tiles": 5.5
+    },
+    {
+      "candidate": "bc_v13_balanced_r01",
+      "baseline": "base_model",
+      "wins": 26,
+      "matches": 40,
+      "win_rate": 0.65,
+      "agent0_win_rate": 0.6,
+      "agent1_win_rate": 0.7,
+      "min_side_win_rate": 0.6,
+      "wilson_low_95": 0.4950559699353738,
+      "avg_city_tiles": 4.75
+    },
+    {
+      "candidate": "bc_v13_conservative_r01",
+      "baseline": "base_model",
+      "wins": 25,
+      "matches": 40,
+      "win_rate": 0.625,
+      "agent0_win_rate": 0.65,
+      "agent1_win_rate": 0.6,
+      "min_side_win_rate": 0.6,
+      "wilson_low_95": 0.4703216005453191,
+      "avg_city_tiles": 4.15
+    },
+    {
+      "candidate": "bc_v13_explore_r01",
+      "baseline": "base_model",
+      "wins": 19,
+      "matches": 40,
+      "win_rate": 0.475,
+      "agent0_win_rate": 0.4,
+      "agent1_win_rate": 0.55,
+      "min_side_win_rate": 0.4,
+      "wilson_low_95": 0.32935229550181694,
+      "avg_city_tiles": 3.1
+    }
+  ],
+  "passed": [
+    {
+      "candidate": "bc_v13_v9diverse_r01",
+      "baseline": "base_model",
+      "wins": 27,
+      "matches": 40,
+      "win_rate": 0.675,
+      "agent0_win_rate": 0.7,
+      "agent1_win_rate": 0.65,
+      "min_side_win_rate": 0.65,
+      "wilson_low_95": 0.52017458088898,
+      "avg_city_tiles": 5.5
+    },
+    {
+      "candidate": "bc_v13_balanced_r01",
+      "baseline": "base_model",
+      "wins": 26,
+      "matches": 40,
+      "win_rate": 0.65,
+      "agent0_win_rate": 0.6,
+      "agent1_win_rate": 0.7,
+      "min_side_win_rate": 0.6,
+      "wilson_low_95": 0.4950559699353738,
+      "avg_city_tiles": 4.75
+    },
+    {
+      "candidate": "bc_v13_conservative_r01",
+      "baseline": "base_model",
+      "wins": 25,
+      "matches": 40,
+      "win_rate": 0.625,
+      "agent0_win_rate": 0.65,
+      "agent1_win_rate": 0.6,
+      "min_side_win_rate": 0.6,
+      "wilson_low_95": 0.4703216005453191,
+      "avg_city_tiles": 4.15
+    }
+  ]
+}
